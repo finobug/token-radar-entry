@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Launch Radar — pre-token protocols ranked by peer-multiple implied value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="scope" aria-hidden="true"><span class="sweep"></span><span class="ring r1"></span><span class="ring r2"></span><span class="blip b1"></span><span class="blip b2"></span></div>
+  <div class="masthead-text">
+    <h1>Token Launch Radar</h1>
+    <p class="tagline">Protocols that record no token yet, ranked by what a launch would be worth under a peer-multiple model, each with the steps to farm it.</p>
+    <p class="meta" id="meta-line">Loading the board…</p>
+  </div>
+  <nav class="views" aria-label="Views">
+    <a href="#/board" data-nav="board">Board</a>
+    <a href="#/method" data-nav="method">How the values are built</a>
+  </nav>
+</header>
+<main id="app" tabindex="-1"></main>
+<footer class="foot">
+  <p>Implied values are this radar's own model claims, worked out from the sealed snapshot's figures alone; they are not predictions that a token will be issued, or when. A protocol here <em>records</em> no token in the snapshot — that is not proof it has none.</p>
+</footer>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
